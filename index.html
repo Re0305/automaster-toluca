@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Básico -->
+    <title>AutoMaster Toluca | Taller Mecánico Profesional en Toluca, Estado de México</title>
+    <meta name="description"
+        content="Taller mecánico profesional en Toluca. Servicio de mecánica general, frenos, suspensión, afinaciones y diagnóstico computarizado. Más de 15 años de experiencia.">
+    <meta name="keywords"
+        content="taller mecánico Toluca, mecánico automotriz, frenos, suspensión, afinación, cambio de aceite, diagnóstico automotriz, Estado de México">
+
+    <!-- Open Graph (WhatsApp, Facebook) -->
+    <meta property="og:title" content="AutoMaster Toluca - Taller Mecánico Profesional">
+    <meta property="og:description"
+        content="Servicio mecánico de confianza en Toluca. Mecánica general, frenos, suspensión y diagnóstico computarizado.">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta property="og:url" content="https://automaster-toluca.pages.dev">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ===================== HEADER/NAV ===================== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <i class="ri-steering-2-fill"></i>
+                <span>Auto<span class="text-accent">Master</span></span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active">Inicio</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Servicios</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">Nosotros</a></li>
+                    <li class="nav__item"><a href="#why-us" class="nav__link">¿Por qué elegirnos?</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contacto</a></li>
+                </ul>
+
+                <div class="nav__close" id="nav-close">
+                    <i class="ri-close-line"></i>
+                </div>
+            </div>
+
+            <div class="nav__buttons">
+                <a href="tel:+527221234567" class="nav__cta">
+                    <i class="ri-phone-fill"></i>
+                    <span>Llamar Ahora</span>
+                </a>
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="ri-menu-line"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero" id="home">
+        <div class="hero__overlay"></div>
+        <div class="hero__particles"></div>
+        <div class="hero__content container">
+            <span class="hero__badge">
+                <i class="ri-shield-check-fill"></i>
+                Más de 15 años de experiencia
+            </span>
+            <h1 class="hero__title">
+                Tu Auto en las <span class="text-accent">Mejores Manos</span>
+            </h1>
+            <p class="hero__description">
+                Servicio mecánico profesional con tecnología de punta y técnicos certificados.
+                Diagnóstico preciso y reparaciones garantizadas en Toluca.
+            </p>
+            <div class="hero__buttons">
+                <a href="#contact" class="btn btn--primary">
+                    <i class="ri-calendar-check-line"></i>
+                    Agendar Cita
+                </a>
+                <a href="#services" class="btn btn--outline">
+                    <i class="ri-tools-fill"></i>
+                    Ver Servicios
+                </a>
+            </div>
+
+            <div class="hero__stats">
+                <div class="hero__stat">
+                    <span class="hero__stat-number">15+</span>
+                    <span class="hero__stat-label">Años de Experiencia</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number">5,000+</span>
+                    <span class="hero__stat-label">Clientes Satisfechos</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number">100%</span>
+                    <span class="hero__stat-label">Garantizado</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero__scroll">
+            <a href="#services">
+                <i class="ri-arrow-down-line"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===================== SERVICES SECTION ===================== -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__subtitle">
+                    <i class="ri-tools-line"></i>
+                    Nuestros Servicios
+                </span>
+                <h2 class="section__title">Soluciones Completas para tu Vehículo</h2>
+                <p class="section__description">
+                    Contamos con el equipo más moderno y técnicos certificados para resolver cualquier problema de tu
+                    auto.
+                </p>
+            </div>
+
+            <div class="services__grid">
+                <!-- Servicio 1 -->
+                <article class="service__card">
+                    <div class="service__icon">
+                        <i class="ri-settings-3-line"></i>
+                    </div>
+                    <h3 class="service__title">Mecánica General</h3>
+                    <p class="service__description">
+                        Reparación y mantenimiento completo de motor, transmisión y sistemas mecánicos.
+                    </p>
+                    <ul class="service__features">
+                        <li><i class="ri-check-line"></i> Reparación de motor</li>
+                        <li><i class="ri-check-line"></i> Transmisión</li>
+                        <li><i class="ri-check-line"></i> Embrague</li>
+                    </ul>
+                </article>
+
+                <!-- Servicio 2 -->
+                <article class="service__card">
+                    <div class="service__icon">
+                        <i class="ri-disc-line"></i>
+                    </div>
+                    <h3 class="service__title">Frenos y Suspensión</h3>
+                    <p class="service__description">
+                        Sistema de frenado y suspensión para tu seguridad en carretera.
+                    </p>
+                    <ul class="service__features">
+                        <li><i class="ri-check-line"></i> Pastillas y discos</li>
+                        <li><i class="ri-check-line"></i> Amortiguadores</li>
+                        <li><i class="ri-check-line"></i> Alineación</li>
+                    </ul>
+                </article>
+
+                <!-- Servicio 3 -->
+                <article class="service__card service__card--featured">
+                    <div class="service__badge">Más Solicitado</div>
+                    <div class="service__icon">
+                        <i class="ri-dashboard-3-line"></i>
+                    </div>
+                    <h3 class="service__title">Diagnóstico Computarizado</h3>
+                    <p class="service__description">
+                        Escáner profesional para detectar fallas con precisión y rapidez.
+                    </p>
+                    <ul class="service__features">
+                        <li><i class="ri-check-line"></i> Lectura de códigos</li>
+                        <li><i class="ri-check-line"></i> Diagnóstico preciso</li>
+                        <li><i class="ri-check-line"></i> Reporte detallado</li>
+                    </ul>
+                </article>
+
+                <!-- Servicio 4 -->
+                <article class="service__card">
+                    <div class="service__icon">
+                        <i class="ri-gas-station-line"></i>
+                    </div>
+                    <h3 class="service__title">Afinación Mayor</h3>
+                    <p class="service__description">
+                        Servicio completo para mantener tu motor en óptimas condiciones.
+                    </p>
+                    <ul class="service__features">
+                        <li><i class="ri-check-line"></i> Bujías y filtros</li>
+                        <li><i class="ri-check-line"></i> Calibración</li>
+                        <li><i class="ri-check-line"></i> Revisión 21 puntos</li>
+                    </ul>
+                </article>
+
+                <!-- Servicio 5 -->
+                <article class="service__card">
+                    <div class="service__icon">
+                        <i class="ri-drop-line"></i>
+                    </div>
+                    <h3 class="service__title">Cambio de Aceite</h3>
+                    <p class="service__description">
+                        Aceites de primera calidad para prolongar la vida de tu motor.
+                    </p>
+                    <ul class="service__features">
+                        <li><i class="ri-check-line"></i> Aceite sintético</li>
+                        <li><i class="ri-check-line"></i> Filtro incluido</li>
+                        <li><i class="ri-check-line"></i> Revisión de niveles</li>
+                    </ul>
+                </article>
+
+                <!-- Servicio 6 -->
+                <article class="service__card">
+                    <div class="service__icon">
+                        <i class="ri-flashlight-line"></i>
+                    </div>
+                    <h3 class="service__title">Sistema Eléctrico</h3>
+                    <p class="service__description">
+                        Diagnóstico y reparación del sistema eléctrico automotriz.
+                    </p>
+                    <ul class="service__features">
+                        <li><i class="ri-check-line"></i> Alternador</li>
+                        <li><i class="ri-check-line"></i> Marcha</li>
+                        <li><i class="ri-check-line"></i> Batería</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about__grid">
+                <div class="about__images">
+                    <div class="about__image about__image--main">
+                        <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600&h=400&fit=crop"
+                            alt="Taller AutoMaster Toluca" loading="lazy">
+                    </div>
+                    <div class="about__image about__image--secondary">
+                        <img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=300&h=200&fit=crop"
+                            alt="Mecánico trabajando" loading="lazy">
+                    </div>
+                    <div class="about__experience">
+                        <span class="about__experience-number">15+</span>
+                        <span class="about__experience-text">Años de<br>Experiencia</span>
+                    </div>
+                </div>
+
+                <div class="about__content">
+                    <span class="section__subtitle">
+                        <i class="ri-team-line"></i>
+                        Sobre Nosotros
+                    </span>
+                    <h2 class="section__title">Expertos en el Cuidado de tu Vehículo</h2>
+                    <p class="about__description">
+                        En <strong>AutoMaster Toluca</strong> nos especializamos en brindar servicio mecánico de la más
+                        alta calidad.
+                        Nuestro equipo de técnicos certificados cuenta con la experiencia y herramientas necesarias para
+                        diagnosticar y reparar cualquier tipo de vehículo.
+                    </p>
+                    <p class="about__description">
+                        Utilizamos tecnología de punta y refacciones de primera calidad para garantizar que tu auto
+                        quede en perfectas condiciones. Tu seguridad y satisfacción son nuestra prioridad.
+                    </p>
+
+                    <div class="about__features">
+                        <div class="about__feature">
+                            <div class="about__feature-icon">
+                                <i class="ri-shield-check-line"></i>
+                            </div>
+                            <div class="about__feature-content">
+                                <h4>Garantía en Servicios</h4>
+                                <p>Todos nuestros trabajos incluyen garantía escrita</p>
+                            </div>
+                        </div>
+                        <div class="about__feature">
+                            <div class="about__feature-icon">
+                                <i class="ri-medal-line"></i>
+                            </div>
+                            <div class="about__feature-content">
+                                <h4>Técnicos Certificados</h4>
+                                <p>Personal capacitado y en constante actualización</p>
+                            </div>
+                        </div>
+                        <div class="about__feature">
+                            <div class="about__feature-icon">
+                                <i class="ri-timer-line"></i>
+                            </div>
+                            <div class="about__feature-content">
+                                <h4>Servicio Rápido</h4>
+                                <p>Diagnóstico en el mismo día, sin cita previa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== WHY US SECTION ===================== -->
+    <section class="why-us section" id="why-us">
+        <div class="container">
+            <div class="section__header section__header--center">
+                <span class="section__subtitle">
+                    <i class="ri-star-line"></i>
+                    ¿Por qué elegirnos?
+                </span>
+                <h2 class="section__title">La Diferencia AutoMaster</h2>
+            </div>
+
+            <div class="why-us__grid">
+                <div class="why-us__card">
+                    <div class="why-us__number">01</div>
+                    <div class="why-us__icon">
+                        <i class="ri-money-dollar-circle-line"></i>
+                    </div>
+                    <h3>Precios Justos</h3>
+                    <p>Cotización transparente sin sorpresas. Siempre aprobamos contigo antes de cualquier trabajo.</p>
+                </div>
+
+                <div class="why-us__card">
+                    <div class="why-us__number">02</div>
+                    <div class="why-us__icon">
+                        <i class="ri-tools-line"></i>
+                    </div>
+                    <h3>Equipo Moderno</h3>
+                    <p>Tecnología de diagnóstico de última generación para detectar cualquier falla con precisión.</p>
+                </div>
+
+                <div class="why-us__card">
+                    <div class="why-us__number">03</div>
+                    <div class="why-us__icon">
+                        <i class="ri-user-heart-line"></i>
+                    </div>
+                    <h3>Atención Personalizada</h3>
+                    <p>Te explicamos cada detalle del diagnóstico y opciones de reparación para que tomes la mejor
+                        decisión.</p>
+                </div>
+
+                <div class="why-us__card">
+                    <div class="why-us__number">04</div>
+                    <div class="why-us__icon">
+                        <i class="ri-shield-star-line"></i>
+                    </div>
+                    <h3>Garantía Total</h3>
+                    <p>Respaldamos todos nuestros servicios con garantía por escrito. Tu tranquilidad es primero.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA SECTION ===================== -->
+    <section class="cta">
+        <div class="cta__overlay"></div>
+        <div class="container">
+            <div class="cta__content">
+                <h2 class="cta__title">¿Tu Auto Necesita Servicio?</h2>
+                <p class="cta__description">
+                    Agenda tu cita hoy y recibe un diagnóstico gratuito.
+                    Nuestros expertos están listos para ayudarte.
+                </p>
+                <div class="cta__buttons">
+                    <a href="https://wa.me/527221234567?text=Hola,%20quiero%20agendar%20una%20cita" target="_blank"
+                        class="btn btn--whatsapp">
+                        <i class="ri-whatsapp-line"></i>
+                        WhatsApp
+                    </a>
+                    <a href="tel:+527221234567" class="btn btn--primary">
+                        <i class="ri-phone-line"></i>
+                        (722) 123-4567
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="contact__grid">
+                <div class="contact__info">
+                    <span class="section__subtitle">
+                        <i class="ri-map-pin-line"></i>
+                        Contáctanos
+                    </span>
+                    <h2 class="section__title">Visítanos o Llámanos</h2>
+                    <p class="contact__intro">
+                        Estamos para servirte. Agenda tu cita o trae tu auto sin cita previa para un diagnóstico rápido.
+                    </p>
+
+                    <div class="contact__data">
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="ri-map-pin-2-fill"></i>
+                            </div>
+                            <div class="contact__text">
+                                <h4>Ubicación</h4>
+                                <p>Av. Independencia 456<br>Col. Centro, Toluca, Estado de México<br>C.P. 50000</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="ri-phone-fill"></i>
+                            </div>
+                            <div class="contact__text">
+                                <h4>Teléfono</h4>
+                                <a href="tel:+527221234567">(722) 123-4567</a>
+                            </div>
+                        </div>
+
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="ri-time-fill"></i>
+                            </div>
+                            <div class="contact__text">
+                                <h4>Horario</h4>
+                                <p>Lunes a Viernes: 8:00 - 18:00<br>Sábados: 9:00 - 14:00</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="ri-mail-fill"></i>
+                            </div>
+                            <div class="contact__text">
+                                <h4>Email</h4>
+                                <a href="mailto:contacto@automastertouca.com">contacto@automastertoluca.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact__social">
+                        <a href="#" target="_blank" class="contact__social-link" aria-label="Facebook">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" target="_blank" class="contact__social-link" aria-label="Instagram">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                        <a href="https://wa.me/527221234567" target="_blank"
+                            class="contact__social-link contact__social-link--whatsapp" aria-label="WhatsApp">
+                            <i class="ri-whatsapp-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact__map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3765.467669837929!2d-99.65588722396!3d19.286251981929!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cd89b5db220f5d%3A0xf0e27be3d8a44d0e!2sToluca%20de%20Lerdo%2C%20M%C3%A9x.!5e0!3m2!1ses!2smx!4v1706546789012!5m2!1ses!2smx"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">
+                        <i class="ri-steering-2-fill"></i>
+                        <span>Auto<span class="text-accent">Master</span></span>
+                    </a>
+                    <p class="footer__description">
+                        Tu taller de confianza en Toluca. Más de 15 años brindando servicio mecánico profesional y
+                        garantizado.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                        <a href="https://wa.me/527221234567" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer__links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__services">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#services">Mecánica General</a></li>
+                        <li><a href="#services">Frenos y Suspensión</a></li>
+                        <li><a href="#services">Diagnóstico</a></li>
+                        <li><a href="#services">Afinaciones</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__contact">
+                    <h4>Contacto</h4>
+                    <p><i class="ri-map-pin-line"></i> Av. Independencia 456, Toluca</p>
+                    <p><i class="ri-phone-line"></i> (722) 123-4567</p>
+                    <p><i class="ri-time-line"></i> Lun-Vie: 8:00-18:00</p>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026 AutoMaster Toluca. Todos los derechos reservados.</p>
+
+                <!-- SMARTIZABLE BADGE -->
+                <a href="https://smartizable.com" target="_blank" class="smartizable-branding">
+                    Crafted with 💜 by <span class="s-initial">S</span><span class="smart-text">martizable</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
